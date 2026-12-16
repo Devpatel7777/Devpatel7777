@@ -11,175 +11,125 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1100&color=00E5FF&center=true&vCenter=true&width=800&lines=Data+Analyst+%26+Machine+Learning+Engineer;Interactive+Power+BI+Dashboards+%26+DAX;Relational+SQL+Architecture+%26+Optimization;Predictive+ML+Pipelines+%7C+Scikit-Learn+%7C+XGBoost;GenAI+Pipelines+%7C+LangChain+%7C+Agentic+Workflows" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=3200&pause=1100&color=DFBA74&center=true&vCenter=true&width=780&lines=AI+%2F+ML+%26+Data+Engineer+%C2%B7+B.Tech+CSE+(2025);Power+BI+Star+Schemas+%26+Fixed+DAX+Reporting;MySQL+3NF+Schemas%2C+CTEs+%26+Multi-Dataset+Python+EDA;Scikit-Learn+ML+(99.5%25+Holdout+%2F+99.45%25+5-Fold+CV);Multi-PDF+LangGraph+RAG+%26+Groq+%2B+Serper+Agents" alt="Dev Patel headline" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=3&width=100%" alt="divider" />
+<p align="center">
+  <a href="https://dev-7-patel-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Live%20Portfolio-dev--7--patel--portfolio.vercel.app-DFBA74?style=for-the-badge&logo=vercel&logoColor=1A1818" alt="Live Portfolio"/></a>
+  &nbsp;
+  <a href="https://linkedin.com/in/dev-patel-0a1291216"><img src="https://img.shields.io/badge/LinkedIn-Dev%20Patel-1A1818?style=for-the-badge&logo=linkedin&logoColor=DFBA74" alt="LinkedIn"/></a>
+  &nbsp;
+  <a href="mailto:devpatel846211@gmail.com"><img src="https://img.shields.io/badge/Email-devpatel846211%40gmail.com-1A1818?style=for-the-badge&logo=gmail&logoColor=DFBA74" alt="Email"/></a>
+  &nbsp;
+  <a href="https://dev-7-patel-portfolio.vercel.app/#contact"><img src="https://img.shields.io/badge/Availability-Immediate%20Joiner-27C93F?style=for-the-badge" alt="Immediate Joiner"/></a>
+</p>
 
 <p align="center">
-  <a href="https://dev-7-patel-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Live%20Portfolio-dev--7--patel--portfolio.vercel.app-00E5FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio"/></a>
-  &nbsp;
-  <a href="https://linkedin.com/in/dev-patel-0a1291216"><img src="https://img.shields.io/badge/LinkedIn-Dev%20Patel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  &nbsp;
-  <a href="mailto:devpatel846211@gmail.com"><img src="https://img.shields.io/badge/Gmail-devpatel846211%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  &nbsp;
-  <a href="https://dev-7-patel-portfolio.vercel.app/#contact"><img src="https://img.shields.io/badge/Status-Open%20To%20Opportunities-27C93F?style=for-the-badge" alt="Status"/></a>
+  <strong>Role-Targeted Portfolio &amp; Tailored 1-Page Resumes:</strong><br/>
+  <a href="https://dev-7-patel-portfolio.vercel.app/?role=aiml">AI / ML &amp; GenAI Track ↗</a> &nbsp;&bull;&nbsp;
+  <a href="https://dev-7-patel-portfolio.vercel.app/?role=ds">Data Scientist Track ↗</a> &nbsp;&bull;&nbsp;
+  <a href="https://dev-7-patel-portfolio.vercel.app/?role=analyst">Data Analyst &amp; Power BI Track ↗</a>
 </p>
 
 ---
 
-### 💻 Executive Telemetry // About Me
+### 👨‍💻 About Me
 
 ```yaml
-Analyst: Dev Patel
-Specialization: Data Analytics, Predictive Machine Learning, Relational SQL, BI Architecture
-Education: Data Science & AI/ML Training (IIT Delhi Rendezvous & Red and White Skill Education)
-Location: Gujarat, India
-Status: Open for Data Analyst, Business Intelligence, Python/SQL & AI/ML Roles
-Portfolio: https://dev-7-patel-portfolio.vercel.app/
-Contact: devpatel846211@gmail.com | +91 93289 77322
+Name:       Dev Patel
+Degree:     B.Tech in Computer Science & Engineering — Parul University (2022–2025)
+Experience: Data Science Intern @ Prodigy InfoTech (May–Jun 2026 · Outstanding Remarks)
+Location:   Ahmedabad, Gujarat, India (Open to Relocation & Remote)
+Notice:     0-Day / Immediate Joiner
+Portfolio:  https://dev-7-patel-portfolio.vercel.app/
 ```
 
-- 📊 **Data Analytics & BI**: Processing 10,000+ transactional records, designing star-schema data models, and authoring dynamic DAX measures for executive Power BI dashboards.
-- 🧠 **Machine Learning & AI**: Building end-to-end predictive pipelines with Scikit-learn and XGBoost for classification, regression, and real-time Streamlit web deployment.
-- 🗄️ **Relational SQL Architecture**: Architecting normalized 3NF schemas in MySQL & PostgreSQL, writing high-performance multi-table joins, CTEs, and window functions.
-- 🤖 **Generative AI & Agentic Systems**: Implementing grounded Multi-PDF RAG engines with Gemini API and autonomous tool-calling agents using Groq LLMs & Serper API.
+- 📊 **Business Intelligence & Power BI:** Designing Star Schema data models (`FactSales` + Date/Customer/Product/Region dimensions) and filter-context DAX time-intelligence (`SAMEPERIODLASTYEAR`) across 4 interactive executive report pages.
+- 🗄️ **SQL & Multi-Dataset EDA:** Writing normalized MySQL 3NF queries (`JOIN`s, CTEs, gap-free `CASE` loyalty tiers, `RANK()` & `SUM() OVER()` windows) and auditing multi-dataset Kaggle/industry CSVs in Python & Pandas.
+- 🧠 **Machine Learning:** Training leakage-free Scikit-learn pipelines (`MinMaxScaler` fit inside training splits only, stratified holdouts, and 5-fold `StratifiedKFold` CV) paired with Streamlit interactive apps.
+- 🤖 **Generative AI & RAG:** Building grounded Multi-PDF Vector RAG (`RecursiveCharacterTextSplitter(1000, 200)`, Gemini embeddings, `InMemoryVectorStore`, `LangGraph MemorySaver`, Groq) and live tool-calling search agents (`ChatGroq` + `Serper API`).
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=3&width=100%" alt="divider" />
+---
 
-### 🌟 Flagship Showcase // Live Interactive Portfolio
+### 🌐 Interactive Portfolio Website ([dev-7-patel-portfolio.vercel.app](https://dev-7-patel-portfolio.vercel.app/))
 
-<table>
-<tr>
-<td width="100%">
+A focused monochrome & brass interactive portfolio engineered with **HTML5, CSS3, Vanilla JS, and Vercel Serverless Functions**:
+- **Systems Workbench (`BI · SQL · ML · RAG`):** Live cross-filtering Power BI charts, interactive SQL query inspector, 22-class Crop ML slider predictor, and live `/api/chat` Groq/Gemini tester right on the home screen.
+- **Role-Targeted Tracks (`?role=`):** Tailor the hero track, featured workbench stage, and 1-page downloadable PDF resume for **AI/ML Engineer**, **Data Scientist**, or **Data Analyst & BI**.
+- **Dev-AI Recruiter Concierge Studio:** Grounded hybrid AI assistant + JD Skill Matcher + direct Resend/Telegram contact delivery.
 
-### 🌐 [Dev Patel — Cyber HUD Data & AI Portfolio](https://dev-7-patel-portfolio.vercel.app/)
+> 👉 **[Open Live Portfolio](https://dev-7-patel-portfolio.vercel.app/)** &nbsp;&bull;&nbsp; 📦 **[Portfolio Source Code (`Devpatel7777/portfolio`)](https://github.com/Devpatel7777/portfolio)**
 
-A production-grade, cyberpunk-inspired interactive developer portfolio engineered with **zero external heavyweight UI dependencies**. Features real-time SVG Git commit DAG branch visualization, interactive 52-week telemetry matrix, Web Audio sound synthesis, terminal emulator (`Dev Patel OS`), and live metric counters.
+---
 
-<br/>
+### 📦 Featured Public Repositories (6 Core Projects)
 
-![Live](https://img.shields.io/badge/status-LIVE-27C93F?style=for-the-badge)
-![Deployment](https://img.shields.io/badge/deployment-Vercel%20Edge%20Network-000000?style=for-the-badge&logo=vercel)
-![Stack](https://img.shields.io/badge/stack-HTML5%20%7C%20CSS3%20%7C%20Vanilla%20JS%20%7C%20Web%20Audio-0A84FF?style=for-the-badge)
-
-<br/>
-
-👉 **[🚀 Launch Live Cyber Portfolio Website](https://dev-7-patel-portfolio.vercel.app/)** &nbsp;&bull;&nbsp; 📦 **[Explore Portfolio Source Code](https://github.com/Devpatel7777/portfolio)**
-
-</td>
-</tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=3&width=100%" alt="divider" />
-
-### 📦 Featured Public Repositories
-
-| Repository | Domain | Core Stack | Key Engineering Highlights | Source |
+| Repository | Track | Stack | Verified Highlights | Link |
 | :--- | :---: | :---: | :--- | :---: |
-| **[power-bi-final](https://github.com/Devpatel7777/power-bi-final)** | Business Intelligence | `Power BI` `DAX` `Data Modeling` | Interactive sales analytics reporting over 10,000+ sales records across 4 categories and 8 core business KPIs. | [Explore ↗](https://github.com/Devpatel7777/power-bi-final) |
-| **[ecommerce-sql-analysis](https://github.com/Devpatel7777/ecommerce-sql-analysis)** | SQL Architecture | `MySQL` `Relational DB` `CTEs` | 6-table normalized 3NF schema, 15+ complex analytical queries with window functions and customer cohort segmentation. | [Explore ↗](https://github.com/Devpatel7777/ecommerce-sql-analysis) |
-| **[ML-Crop-Recommendation](https://github.com/Devpatel7777/ML-Crop-Recommendation)** | Machine Learning | `Python` `Scikit-learn` `Streamlit` | Multi-class ML classification predicting 22 crop types from 7 soil and weather features with real-time field data input. | [Explore ↗](https://github.com/Devpatel7777/ML-Crop-Recommendation) |
-| **[Gen_AI](https://github.com/Devpatel7777/Gen_AI)** | Generative AI | `LangChain` `Gemini API` `RAG` | Multi-PDF RAG assistant with Gemini embeddings and vector retrieval for 100% grounded document QA and exam prep. | [Explore ↗](https://github.com/Devpatel7777/Gen_AI) |
-| **[AI-Travel-Planner](https://github.com/Devpatel7777/AI-Travel-Planner)** | Autonomous Agents | `Groq LLM` `Serper API` `LangChain` | Autonomous tool-calling agent orchestrating real-time web search for flight, budget, and live weather telemetry. | [Explore ↗](https://github.com/Devpatel7777/AI-Travel-Planner) |
-| **[Prodigy-InfoTech](https://github.com/Devpatel7777/Prodigy-InfoTech)** | Data Science | `Pandas` `NumPy` `Matplotlib` `EDA` | Comprehensive exploratory data analysis across 500k+ records, outlier treatment, and demographic correlation models. | [Explore ↗](https://github.com/Devpatel7777/Prodigy-InfoTech) |
+| **[power-bi-final](https://github.com/Devpatel7777/power-bi-final)** | Data & BI | `Power BI` `DAX` `Star Schema` | 4 real `.pbix` report pages (`Main Page`, `Region Sales`, `Sales Report`, `Customer Analysis`) with YoY variance and category drilldowns. | [Repo ↗](https://github.com/Devpatel7777/power-bi-final) |
+| **[ecommerce-sql-analysis](https://github.com/Devpatel7777/ecommerce-sql-analysis)** | SQL / Analytics | `MySQL 8.0` `3NF` `CTEs` `Windows` | 6-table InnoDB schema with gap-free `CASE` tiers (`20K–250K` Silver), `CategoryRevenue` / `CustomerSpend` CTEs, and `RANK()`/`SUM() OVER()` queries. | [Repo ↗](https://github.com/Devpatel7777/ecommerce-sql-analysis) |
+| **[ML-Crop-Recommendation](https://github.com/Devpatel7777/ML-Crop-Recommendation)** | Machine Learning | `Scikit-learn` `Streamlit` `unittest` | 22-class crop prediction (7 soil/climate features, zero-leak `MinMaxScaler`): `99.5%` Gaussian NB (`80/20` holdout) / `99.45%` 5-fold CV + unit tests. | [Repo ↗](https://github.com/Devpatel7777/ML-Crop-Recommendation) |
+| **[Gen_AI](https://github.com/Devpatel7777/Gen_AI)** | GenAI & RAG | `LangChain` `LangGraph` `Gemini` `Groq` | **AI Coach** (`Rag_Chatbot.py`, `chunk=1000/overlap=200`, Gemini embeddings, `InMemoryVectorStore`, `MemorySaver`) + **Smart Study Buddy** quiz/note generator. | [Repo ↗](https://github.com/Devpatel7777/Gen_AI) |
+| **[AI-Travel-Planner](https://github.com/Devpatel7777/AI-Travel-Planner)** | AI Agents | `ChatGroq` `Serper API` `Streamlit` | Tool-calling travel assistant combining `Llama-3.1-8B` on Groq with live Google search (`GoogleSerperAPIWrapper`) for budget-aware itineraries. | [Repo ↗](https://github.com/Devpatel7777/AI-Travel-Planner) |
+| **[Prodigy-InfoTech](https://github.com/Devpatel7777/Prodigy-InfoTech)** | Data Science | `Pandas` `NumPy` `Matplotlib` `Seaborn` | Data Science Internship (*Outstanding Remarks*): 5 versioned notebooks auditing a `500K`-row US Accidents sample + 4 Kaggle datasets (`~121K` rows). | [Repo ↗](https://github.com/Devpatel7777/Prodigy-InfoTech) |
 
 <p align="center">
   <a href="https://github.com/Devpatel7777?tab=repositories">
-    <img src="https://img.shields.io/badge/View%20All%20Public%20Repositories%20%E2%86%92-0A101F?style=for-the-badge&logo=github&logoColor=00E5FF" alt="View all repos"/>
+    <img src="https://img.shields.io/badge/Browse%20All%20Repositories-1A1818?style=for-the-badge&logo=github&logoColor=DFBA74" alt="View all repositories"/>
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=3&width=100%" alt="divider" />
+---
 
-### ⚡ Technical Arsenal &amp; Ecosystem
+### 🛠️ Verified Technical Stack & Credentials
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,postgres,git,github,fastapi,scikitlearn,tensorflow,docker,linux,vscode,postman&theme=dark" alt="Skill Icons" />
+  <img src="https://skillicons.dev/icons?i=python,mysql,sklearn,html,css,js,git,github,vercel,vscode,linux,postman&theme=dark" alt="Skill Icons" />
+</div>
+
+<br/>
+
+| Area | Verified Tools &amp; Frameworks |
+| :--- | :--- |
+| **Languages &amp; Web** | `Python` &bull; `SQL (MySQL)` &bull; `JavaScript` &bull; `HTML5 / CSS3` &bull; `Streamlit` &bull; `Vercel Serverless` |
+| **BI &amp; Data Analysis** | `Power BI (DAX, Power Query, Star Schema)` &bull; `Pandas` &bull; `NumPy` &bull; `Matplotlib` &bull; `Seaborn` |
+| **Machine Learning** | `Scikit-learn (GaussianNB, KNN, LogReg, MLP, SVC)` &bull; `StratifiedKFold CV` &bull; `unittest` |
+| **GenAI &amp; LLMs** | `LangChain` &bull; `LangGraph (MemorySaver)` &bull; `Google Gemini Embeddings` &bull; `Groq LPU` &bull; `Serper Search API` |
+| **Credentials** | `Prodigy InfoTech (Outstanding Remarks)` &bull; `TATA GenAI & Data Vis` &bull; `Deloitte Data Analytics` &bull; `Nasscom thingQbator` |
+
+---
+
+### 📊 GitHub Activity & Contribution Snake
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Devpatel7777&theme=dark&background=151414&border=2E2927&stroke=DFBA74&ring=DFBA74&fire=DFBA74&currStreakNum=E8E4E0&sideNums=E8E4E0&sideLabels=B0A69E&dates=8A8078&hide_border=false" alt="GitHub streak stats" width="100%" />
+  <br/><br/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Devpatel7777&show_icons=true&hide_rank=true&title_color=DFBA74&icon_color=DFBA74&text_color=E8E4E0&bg_color=151414&border_color=2E2927&hide_border=false" alt="GitHub stats" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devpatel7777&layout=compact&title_color=DFBA74&text_color=E8E4E0&bg_color=151414&border_color=2E2927&hide_border=false" alt="Top languages" width="49%" />
 </div>
 
 <br/>
 
 <div align="center">
-
-| Category | Verified Technologies &amp; Tools |
-| :--- | :--- |
-| **Programming &amp; Scripting** | `Python (Pandas, NumPy)` &bull; `SQL (MySQL, PostgreSQL)` &bull; `JavaScript` &bull; `HTML5 / CSS3` &bull; `Bash` |
-| **Data Analytics &amp; BI** | `Power BI (DAX, Power Query)` &bull; `Advanced Excel (Pivot, VLOOKUP)` &bull; `Matplotlib` &bull; `Seaborn` &bull; `EDA` |
-| **Machine Learning &amp; AI** | `Scikit-learn` &bull; `XGBoost` &bull; `Supervised Learning` &bull; `Model Evaluation` &bull; `Streamlit` |
-| **Generative AI &amp; LLMs** | `LangChain` &bull; `Google Gemini API` &bull; `Groq API` &bull; `RAG Pipelines` &bull; `Serper Search API` |
-| **Databases &amp; Tools** | `MySQL Workbench` &bull; `PostgreSQL` &bull; `Git &amp; GitHub` &bull; `VS Code` &bull; `Jupyter Notebook` &bull; `Vercel` |
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=3&width=100%" alt="divider" />
-
-### 📊 GitHub Telemetry &amp; Statistics
-
-<div align="center">
-
-<!-- Streak Stats -->
-<picture>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Devpatel7777&theme=tokyonight&background=0A101F&border=22314d&stroke=00E5FF&ring=00E5FF&fire=F09819&currStreakNum=00E5FF&sideNums=c9d6e8&sideLabels=94A3B8&dates=5b6b85&hide_border=true" alt="GitHub streak stats" width="100%" />
-</picture>
-
-<br/><br/>
-
-<!-- Stats and top langs grid -->
-<img src="https://github-readme-stats.vercel.app/api?username=Devpatel7777&show_icons=true&hide_rank=true&title_color=00E5FF&icon_color=0A84FF&text_color=c9d6e8&bg_color=0A101F&border_color=22314d&hide_border=true" alt="GitHub stats" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Devpatel7777&layout=compact&title_color=00E5FF&text_color=c9d6e8&bg_color=0A101F&border_color=22314d&langs_count=8&hide_border=true" alt="Top languages" width="49%" />
-
-<br/><br/>
-
-<!-- Followers and Profile Views badges -->
-<img src="https://img.shields.io/github/followers/Devpatel7777?label=Followers&style=for-the-badge&color=00E5FF&labelColor=0A101F&logo=github&logoColor=white" alt="GitHub followers" />
-&nbsp;&nbsp;
-<img src="https://hits.sh/github.com/Devpatel7777.svg?label=Profile%20Views&color=00E5FF&labelColor=0A101F&style=for-the-badge" alt="Profile views" />
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=3&width=100%" alt="divider" />
-
-### 🐍 Contribution Activity Grid Snake
-
-<div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Devpatel7777/Devpatel7777/output/github-contribution-grid-snake-dark.svg?v=1" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Devpatel7777/Devpatel7777/output/github-contribution-grid-snake.svg?v=1" />
   <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Devpatel7777/Devpatel7777/output/github-contribution-grid-snake-dark.svg?v=1" width="100%" />
 </picture>
-
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=3&width=100%" alt="divider" />
+---
 
-### 📬 Contact &amp; Connect
+### 📬 Direct Contact
 
 <div align="center">
 
-<a href="https://linkedin.com/in/dev-patel-0a1291216">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
+<a href="https://linkedin.com/in/dev-patel-0a1291216"><img src="https://img.shields.io/badge/LinkedIn-Connect-1A1818?style=for-the-badge&logo=linkedin&logoColor=DFBA74" alt="LinkedIn"/></a>
 &nbsp;&nbsp;
-<a href="mailto:devpatel846211@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-devpatel846211%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-</a>
+<a href="mailto:devpatel846211@gmail.com"><img src="https://img.shields.io/badge/Email-devpatel846211%40gmail.com-1A1818?style=for-the-badge&logo=gmail&logoColor=DFBA74" alt="Gmail"/></a>
 &nbsp;&nbsp;
-<a href="https://dev-7-patel-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Live%20Portfolio-00E5FF?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio"/>
-</a>
+<a href="https://dev-7-patel-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Live-DFBA74?style=for-the-badge&logo=vercel&logoColor=1A1818" alt="Portfolio"/></a>
 &nbsp;&nbsp;
-<a href="tel:+919328977322">
-  <img src="https://img.shields.io/badge/Phone-+91%2093289%2077322-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone"/>
-</a>
-
-<br/><br/>
-
-<p align="center"><sub>Designed with precision. Open for high-impact analytical engineering and machine learning roles.</sub></p>
+<a href="tel:+919328977322"><img src="https://img.shields.io/badge/Phone-+91%2093289%2077322-1A1818?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="Phone"/></a>
 
 </div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=120&section=footer" alt="footer" />
