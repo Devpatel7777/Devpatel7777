@@ -11,7 +11,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1100&color=00E5FF&center=true&vCenter=true&width=800&lines=AI+%2F+ML+%26+Data+Engineer+%C2%B7+B.Tech+CSE+(2025);FastAPI+Fraud+Risk+API+(0.9581+PR-AUC+%C2%B7+Docker+%C2%B7+CI);Multi-PDF+RAG+(LangChain+%C2%B7+ChromaDB+%C2%B7+LangGraph+%C2%B7+Groq);Power+BI+Star+Schemas+%26+MySQL+3NF+Window+Analytics;Scikit-Learn+ML+(99.5%25+Holdout+%2F+99.45%25+5-Fold+CV)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1100&color=00E5FF&center=true&vCenter=true&width=800&lines=AI+%2F+ML+%26+Data+Engineer+%C2%B7+B.Tech+CSE+(2025);FastAPI+Fraud+Risk+API+(0.9581+PR-AUC+%C2%B7+Docker+%C2%B7+CI);Multi-PDF+RAG+(LangChain+%C2%B7+ChromaDB+%C2%B7+LangGraph+%C2%B7+Groq);Quick-Commerce+Excel+What-If%2C+Power+BI+%26+MySQL+3NF;Scikit-Learn+ML+(99.5%25+Holdout+%2F+99.45%25+5-Fold+CV)" alt="Typing SVG" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=3&width=100%" alt="divider" />
@@ -47,7 +47,7 @@ Portfolio:  https://dev-7-patel-portfolio.vercel.app/
 ```
 
 - ⚡ **MLOps & Production APIs:** Deploying real-time Scikit-learn scoring services (`FastAPI`, Pydantic validation, `HistGradientBoosting` `0.9581` Test PR-AUC, `Dockerfile`, and `pytest` GitHub Actions CI).
-- 📊 **Business Intelligence & Power BI:** Designing Star Schema data models (`FactSales` + Date/Customer/Product/Region dimensions) and filter-context DAX time-intelligence (`SAMEPERIODLASTYEAR`) across 4 interactive executive report pages.
+- 📊 **Business Intelligence, Excel & Power BI:** Designing Star Schema data models (`FactSales` + Date/Customer/Product/Region dimensions, `SAMEPERIODLASTYEAR` YoY DAX) and interactive Blinkit-style Excel dashboards (`11,460`-order Quick-Commerce audit with 5 Pivot Slicers, `3-Color Scale` bottleneck heatmaps, and live formula-driven What-If SLA Simulators lifting OTIF `19.7% -> 52.0%`).
 - 🗄️ **SQL & Multi-Dataset EDA:** Writing normalized MySQL 3NF queries (`JOIN`s, CTEs, gap-free `CASE` loyalty tiers, `RANK()` & `SUM() OVER()` windows) and auditing multi-dataset Kaggle/industry CSVs in Python & Pandas.
 - 🧠 **Machine Learning:** Training leakage-free Scikit-learn pipelines (`MinMaxScaler` fit inside training splits only, stratified holdouts, and 5-fold `StratifiedKFold` CV) paired with Streamlit interactive apps.
 - 🤖 **Generative AI & RAG:** Building grounded Multi-PDF Vector RAG (`ChromaDB` + `all-MiniLM-L6-v2` with page citations & refusal guardrails, plus `LangGraph MemorySaver` + Gemini/Groq) and live tool-calling search agents (`ChatGroq` + `Serper API`).
@@ -80,11 +80,12 @@ A focused monochrome &amp; brass interactive engineering portfolio built with **
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=3&width=100%" alt="divider" />
 
-### 📦 Featured Public Repositories (8 Core Projects)
+### 📦 Featured Public Repositories (9 Core Projects)
 
 | Repository | Domain | Core Stack | Verified Engineering Highlights | Source |
 | :--- | :---: | :---: | :--- | :---: |
 | **[fraud-detection-mlops](https://github.com/Devpatel7777/fraud-detection-mlops)** | ML Service &amp; MLOps | `FastAPI` `Scikit-learn` `Docker` `pytest` | Real-time payment risk API (`APPROVE` / `REVIEW` / `BLOCK`), `0.9581` Test PR-AUC (`0.9930` ROC-AUC), live console, Swagger `/docs`, 5 `pytest` checks &amp; CI. | [Explore ↗](https://github.com/Devpatel7777/fraud-detection-mlops) |
+| **[quick-commerce-sla-analytics](https://github.com/Devpatel7777/quick-commerce-sla-analytics)** | Excel &amp; Ops BI | `Excel` `Pivot Slicers` `SQL` `Streamlit` | `11,460`-order Ahmedabad delivery ops (`₹64.09L` GMV): Blinkit-style 5-tab workbook, 5 live Slicers, 4-stage SLA heatmap, rating churn (`₹28.95L`), &amp; What-If Simulator (`19.7% -> 52.0%` OTIF). | [Explore ↗](https://github.com/Devpatel7777/quick-commerce-sla-analytics) |
 | **[Campus_knowledge_Ai](https://github.com/Devpatel7777/Campus_knowledge_Ai)** | RAG System | `LangChain` `ChromaDB` `Groq` `Streamlit` | Multi-PDF Q&amp;A assistant using `all-MiniLM-L6-v2` embeddings (`800`/`150` chunks), page-level source citations, and strict refusal guardrails. | [Explore ↗](https://github.com/Devpatel7777/Campus_knowledge_Ai) |
 | **[power-bi-final](https://github.com/Devpatel7777/power-bi-final)** | Business Intelligence | `Power BI` `DAX` `Star Schema` | 4 real `.pbix` report pages (`Main Page`, `Region Sales`, `Sales Report`, `Customer Analysis`) with `SAMEPERIODLASTYEAR` YoY variance and drilldowns. | [Explore ↗](https://github.com/Devpatel7777/power-bi-final) |
 | **[ecommerce-sql-analysis](https://github.com/Devpatel7777/ecommerce-sql-analysis)** | SQL Architecture | `MySQL 8.0` `3NF` `CTEs` `Windows` | 6-table InnoDB schema with gap-free `CASE` loyalty tiers (`20K–250K` Silver), `CategoryRevenue` / `CustomerSpend` CTEs, and `RANK()`/`SUM() OVER()` queries. | [Explore ↗](https://github.com/Devpatel7777/ecommerce-sql-analysis) |
@@ -114,7 +115,7 @@ A focused monochrome &amp; brass interactive engineering portfolio built with **
 | Category | Verified Technologies &amp; Credentials |
 | :--- | :--- |
 | **Languages &amp; Web** | `Python` &bull; `SQL (MySQL 8.0)` &bull; `FastAPI` &bull; `JavaScript` &bull; `HTML5 / CSS3` &bull; `Streamlit` &bull; `Vercel Serverless` |
-| **BI &amp; Data Analysis** | `Power BI (DAX, Power Query, Star Schema)` &bull; `Pandas` &bull; `NumPy` &bull; `Matplotlib` &bull; `Seaborn` |
+| **BI &amp; Data Analysis** | `Microsoft Excel (PivotTables, Slicers, ColorScale Heatmaps, What-If Modeling, INDEX/MATCH)` &bull; `Power BI (DAX, Power Query, Star Schema)` &bull; `SQLite` &bull; `Pandas` &bull; `NumPy` &bull; `Matplotlib` &bull; `Seaborn` |
 | **Machine Learning &amp; MLOps** | `Scikit-learn (HistGradientBoosting, GaussianNB, KNN, LogReg, MLP, SVC)` &bull; `StratifiedKFold CV` &bull; `Pydantic` &bull; `Docker` &bull; `pytest` &bull; `unittest` |
 | **Generative AI &amp; LLMs** | `LangChain` &bull; `LangGraph (MemorySaver)` &bull; `ChromaDB` &bull; `all-MiniLM-L6-v2` &bull; `Gemini Embeddings` &bull; `Groq LPU` &bull; `Serper Search API` |
 | **Credentials** | `Prodigy InfoTech (Outstanding Remarks)` &bull; `TATA GenAI & Data Vis` &bull; `Deloitte Data Analytics` &bull; `Nasscom thingQbator` |
