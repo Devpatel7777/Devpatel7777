@@ -11,8 +11,10 @@
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1100&color=00E5FF&center=true&vCenter=true&width=800&lines=AI+%2F+ML+%26+Data+Engineer+%C2%B7+B.Tech+CSE+(2025);FastAPI+Fraud+Risk+API+(0.9581+PR-AUC+%C2%B7+Docker+%C2%B7+CI);Multi-PDF+RAG+(LangChain+%C2%B7+ChromaDB+%C2%B7+LangGraph+%C2%B7+Groq);Quick-Commerce+Excel+What-If%2C+Power+BI+%26+MySQL+3NF;Scikit-Learn+ML+(99.5%25+Holdout+%2F+99.45%25+5-Fold+CV)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=3200&pause=1100&color=00E5FF&center=true&vCenter=true&width=820&lines=AI+%2F+ML+Engineer+%C2%B7+Computer+Vision%2C+GenAI+Agents+%26+ML+APIs;Fraud+Detection+FastAPI+(0.9581+PR-AUC+%C2%B7+Docker+%C2%B7+CI);Multi-Domain+Defect+Vision+(ResNet18+%C2%B7+Grad-CAM+%C2%B7+ONNX);HealthGuard+Claim+Triage+(LangGraph+HITL+%C2%B7+ChromaDB+RRF);Campus+Multi-PDF+RAG+%2B+Prodigy+500K+EDA+%2B+Power+BI" alt="Typing SVG" />
 </div>
+
+<p align="center"><strong>AI/ML Engineer (B.Tech CSE '25) building FastAPI ML APIs, PyTorch/ONNX computer vision inspectors, and LangGraph RAG agents.</strong></p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=3&width=100%" alt="divider" />
 
@@ -47,10 +49,9 @@ Portfolio:  https://dev-7-patel-portfolio.vercel.app/
 ```
 
 - ⚡ **MLOps & Production APIs:** Deploying real-time Scikit-learn scoring services (`FastAPI`, Pydantic validation, `HistGradientBoosting` `0.9581` Test PR-AUC, `Dockerfile`, and `pytest` GitHub Actions CI).
-- 📊 **Business Intelligence, Excel & Power BI:** Designing Star Schema data models (`FactSales` + Date/Customer/Product/Region dimensions, `SAMEPERIODLASTYEAR` YoY DAX) and interactive Blinkit-style Excel dashboards (`11,460`-order Quick-Commerce audit with 5 Pivot Slicers, `3-Color Scale` bottleneck heatmaps, and live formula-driven What-If SLA Simulators lifting OTIF `19.7% -> 52.0%`).
-- 🗄️ **SQL & Multi-Dataset EDA:** Writing normalized MySQL 3NF queries (`JOIN`s, CTEs, gap-free `CASE` loyalty tiers, `RANK()` & `SUM() OVER()` windows) and auditing multi-dataset Kaggle/industry CSVs in Python & Pandas.
-- 🧠 **Machine Learning:** Training leakage-free Scikit-learn pipelines (`MinMaxScaler` fit inside training splits only, stratified holdouts, and 5-fold `StratifiedKFold` CV) paired with Streamlit interactive apps.
-- 🤖 **Generative AI & RAG:** Building grounded Multi-PDF Vector RAG (`ChromaDB` + `all-MiniLM-L6-v2` with page citations & refusal guardrails, plus `LangGraph MemorySaver` + Gemini/Groq) and live tool-calling search agents (`ChatGroq` + `Serper API`).
+- 🔍 **Computer Vision (PyTorch + ONNX):** Multi-domain metal surface inspection combining `320×320` aspect-preserving letterboxing, Dual Avg+Max Pooling `ResNet18`, Grad-CAM heatmaps, Tri-Gate OOD checks, and CPU ONNX Runtime inference.
+- 🤖 **Agentic RAG & Guardrails:** LangGraph Human-in-the-Loop insurance claim triage pairing BM25 + ChromaDB RRF policy retrieval with deterministic INR math and SQLite audit logs, plus Multi-PDF Campus RAG (`9/9` pytest).
+- 📊 **Analytics, Power BI & SQL:** Designing Star Schema Power BI dashboards (`SAMEPERIODLASTYEAR` YoY DAX), normalized 3NF MySQL schemas (`CTEs`, `RANK()`, `SUM() OVER()`), and auditing 500K+ rows across 5 datasets in Python.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=3&width=100%" alt="divider" />
 
@@ -60,9 +61,9 @@ Portfolio:  https://dev-7-patel-portfolio.vercel.app/
 <tr>
 <td width="100%">
 
-### 🌐 [Dev Patel — Interactive Data & AI Systems Portfolio](https://dev-7-patel-portfolio.vercel.app/)
+### 🌐 [Dev Patel — AI/ML Engineer Portfolio](https://dev-7-patel-portfolio.vercel.app/)
 
-A focused monochrome &amp; brass interactive engineering portfolio built with **HTML5, CSS3, Vanilla JS, and Vercel Serverless Functions**. Features a live **Systems Workbench (`BI · SQL · ML · RAG`)** with cross-filtering Power BI charts, an interactive SQL query inspector, a 22-class Crop ML predictor, live `/api/chat` testing, role-targeted 1-page PDF resumes (`?role=`), and a grounded **Dev-AI Recruiter Concierge Studio**.
+A focused monochrome &amp; brass interactive engineering portfolio built with **HTML5, CSS3, Vanilla JS, and Vercel Serverless Functions**. Leads with live interactive sandboxes in **Systems Workbench (`ML · CV · AGENT · RAG · BI · SQL`)** covering Fraud Risk scoring, Multi-Domain Defect Vision (`ResNet18 + Grad-CAM + ONNX`), HealthGuard Claim Triage (`LangGraph HITL`), Campus RAG, Power BI, and 3NF MySQL — plus role-targeted 1-page PDF resumes (`?role=`) and a grounded **Dev-AI Concierge**.
 
 <br/>
 
@@ -80,19 +81,18 @@ A focused monochrome &amp; brass interactive engineering portfolio built with **
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=3&width=100%" alt="divider" />
 
-### 📦 Featured Public Repositories (9 Core Projects)
+### 📦 Featured Public Repositories
 
-| Repository | Domain | Core Stack | Verified Engineering Highlights | Source |
+| Repository | Domain | Core Stack | Engineering Highlights | Source |
 | :--- | :---: | :---: | :--- | :---: |
-| **[fraud-detection-mlops](https://github.com/Devpatel7777/fraud-detection-mlops)** | ML Service &amp; MLOps | `FastAPI` `Scikit-learn` `Docker` `pytest` | Real-time payment risk API (`APPROVE` / `REVIEW` / `BLOCK`), `0.9581` Test PR-AUC (`0.9930` ROC-AUC), live console, Swagger `/docs`, 5 `pytest` checks &amp; CI. | [Explore ↗](https://github.com/Devpatel7777/fraud-detection-mlops) |
-| **[quick-commerce-sla-analytics](https://github.com/Devpatel7777/quick-commerce-sla-analytics)** | Excel &amp; Ops BI | `Excel` `Pivot Slicers` `SQL` `Streamlit` | `11,460`-order Ahmedabad delivery ops (`₹64.09L` GMV): Blinkit-style 5-tab workbook, 5 live Slicers, 4-stage SLA heatmap, rating churn (`₹28.95L`), &amp; What-If Simulator (`19.7% -> 52.0%` OTIF). | [Explore ↗](https://github.com/Devpatel7777/quick-commerce-sla-analytics) |
-| **[Campus_knowledge_Ai](https://github.com/Devpatel7777/Campus_knowledge_Ai)** | RAG System | `LangChain` `ChromaDB` `Groq` `Streamlit` | Multi-PDF Q&amp;A assistant using `all-MiniLM-L6-v2` embeddings (`800`/`150` chunks), page-level source citations, and strict refusal guardrails. | [Explore ↗](https://github.com/Devpatel7777/Campus_knowledge_Ai) |
-| **[power-bi-final](https://github.com/Devpatel7777/power-bi-final)** | Business Intelligence | `Power BI` `DAX` `Star Schema` | 4 real `.pbix` report pages (`Main Page`, `Region Sales`, `Sales Report`, `Customer Analysis`) with `SAMEPERIODLASTYEAR` YoY variance and drilldowns. | [Explore ↗](https://github.com/Devpatel7777/power-bi-final) |
-| **[ecommerce-sql-analysis](https://github.com/Devpatel7777/ecommerce-sql-analysis)** | SQL Architecture | `MySQL 8.0` `3NF` `CTEs` `Windows` | 6-table InnoDB schema with gap-free `CASE` loyalty tiers (`20K–250K` Silver), `CategoryRevenue` / `CustomerSpend` CTEs, and `RANK()`/`SUM() OVER()` queries. | [Explore ↗](https://github.com/Devpatel7777/ecommerce-sql-analysis) |
-| **[ML-Crop-Recommendation](https://github.com/Devpatel7777/ML-Crop-Recommendation)** | Machine Learning | `Scikit-learn` `Streamlit` `unittest` | 22-class crop prediction across 7 soil/climate features with split-isolated `MinMaxScaler`: `99.5%` Gaussian NB (`80/20` holdout) / `99.45%` 5-fold CV + unit tests. | [Explore ↗](https://github.com/Devpatel7777/ML-Crop-Recommendation) |
-| **[Gen_AI](https://github.com/Devpatel7777/Gen_AI)** | GenAI &amp; RAG | `LangChain` `LangGraph` `Gemini` `Groq` | **AI Coach** (`Rag_Chatbot.py`, `1000`/`200` chunks, Gemini embeddings, `InMemoryVectorStore`, `MemorySaver`) + **Smart Study Buddy** quiz/note generator. | [Explore ↗](https://github.com/Devpatel7777/Gen_AI) |
-| **[AI-Travel-Planner](https://github.com/Devpatel7777/AI-Travel-Planner)** | AI Agents | `ChatGroq` `Serper API` `Streamlit` | Tool-calling travel assistant combining `Llama-3.1-8B` on Groq with live Google Search (`GoogleSerperAPIWrapper`) for budget-aware itineraries. | [Explore ↗](https://github.com/Devpatel7777/AI-Travel-Planner) |
-| **[Prodigy-InfoTech](https://github.com/Devpatel7777/Prodigy-InfoTech)** | Data Science | `Pandas` `NumPy` `Matplotlib` `Seaborn` | Data Science Internship (*Outstanding Remarks*): 5 versioned notebooks auditing a `500K`-row US Accidents sample + 4 Kaggle datasets (`~121K` rows). | [Explore ↗](https://github.com/Devpatel7777/Prodigy-InfoTech) |
+| **[fraud-detection-mlops](https://github.com/Devpatel7777/fraud-detection-mlops)** | ML Service &amp; MLOps | `FastAPI` `Scikit-learn` `Docker` `pytest` | Real-time card risk API (`APPROVE` / `REVIEW` / `BLOCK`) on 15K Sparkov sample rows: `0.9581` Test PR-AUC, `89.5%` recall at `90.9%` precision, 5 `pytest` checks, CI &amp; Docker. | [Explore ↗](https://github.com/Devpatel7777/fraud-detection-mlops) |
+| **[manufacturing-defect-vision](https://github.com/Devpatel7777/manufacturing-defect-vision)** | Computer Vision | `PyTorch` `ONNX` `Grad-CAM` `FastAPI` | Multi-domain `ResNet18` surface detector across 3,043 parts (`224`-tile grouped leak-free split): `0.9912` Test PR-AUC, `97.3%` precision, `94.1%` recall on `652` test images, `22.66ms` CPU ONNX &amp; Tri-Gate OOD. | [Explore ↗](https://github.com/Devpatel7777/manufacturing-defect-vision) |
+| **[insurance-claim-agent](https://github.com/Devpatel7777/insurance-claim-agent)** | Agentic RAG | `LangGraph` `ChromaDB` `BM25` `FastAPI` | Human-in-the-Loop claim triage pairing BM25 + ChromaDB retrieval (`17.57ms` median on 12 synthetic eval queries) with deterministic IRDAI/room-cap INR rules (`6/6` cases), SQLite audit &amp; 7 `pytest` checks. | [Explore ↗](https://github.com/Devpatel7777/insurance-claim-agent) |
+| **[Campus_knowledge_Ai](https://github.com/Devpatel7777/Campus_knowledge_Ai)** | RAG System | `LangChain` `ChromaDB` `Groq` `Streamlit` | Multi-PDF Q&amp;A assistant using `all-MiniLM-L6-v2` embeddings (`800`/`150` chunks), page citations, refusal guardrails &amp; `9/9` passing `pytest` suite. | [Explore ↗](https://github.com/Devpatel7777/Campus_knowledge_Ai) |
+| **[ML-Crop-Recommendation](https://github.com/Devpatel7777/ML-Crop-Recommendation)** | Supervised ML | `Scikit-learn` `Streamlit` `unittest` | 22-class crop prediction across 7 soil/climate features with split-isolated `MinMaxScaler`: `99.5%` GaussianNB holdout (`99.45%` 5-fold CV) + tests. | [Explore ↗](https://github.com/Devpatel7777/ML-Crop-Recommendation) |
+| **[Prodigy-InfoTech](https://github.com/Devpatel7777/Prodigy-InfoTech)** | Data Science | `Pandas` `NumPy` `Matplotlib` `Seaborn` | Data Science Internship (*Outstanding Remarks*): 5 notebooks auditing a `500K`-row US Accidents sample + 4 Kaggle datasets (`~121K` rows). | [Explore ↗](https://github.com/Devpatel7777/Prodigy-InfoTech) |
+| **[power-bi-final](https://github.com/Devpatel7777/power-bi-final)** | Business Intelligence | `Power BI` `DAX` `Star Schema` | 4 `.pbix` report pages (`Main Page`, `Region Sales`, `Sales Report`, `Customer Analysis`) with `SAMEPERIODLASTYEAR` YoY DAX measures. | [Explore ↗](https://github.com/Devpatel7777/power-bi-final) |
+| **[ecommerce-sql-analysis](https://github.com/Devpatel7777/ecommerce-sql-analysis)** | SQL Architecture | `MySQL 8.0` `3NF` `CTEs` `Windows` | 6-table InnoDB schema with gap-free `CASE` loyalty tiers, `CategoryRevenue` CTEs, and `RANK()`/`SUM() OVER()` queries. | [Explore ↗](https://github.com/Devpatel7777/ecommerce-sql-analysis) |
 
 <p align="center">
   <a href="https://github.com/Devpatel7777?tab=repositories">
@@ -105,7 +105,7 @@ A focused monochrome &amp; brass interactive engineering portfolio built with **
 ### ⚡ Technical Arsenal &amp; Ecosystem
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,mysql,fastapi,docker,sklearn,html,css,js,git,github,vercel,vscode,linux,postman&theme=dark" alt="Skill Icons" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,docker,sklearn,mysql,git,github,html,css,js,vercel,vscode,linux&theme=dark" alt="Skill Icons" />
 </div>
 
 <br/>
@@ -114,11 +114,10 @@ A focused monochrome &amp; brass interactive engineering portfolio built with **
 
 | Category | Verified Technologies &amp; Credentials |
 | :--- | :--- |
-| **Languages &amp; Web** | `Python` &bull; `SQL (MySQL 8.0)` &bull; `FastAPI` &bull; `JavaScript` &bull; `HTML5 / CSS3` &bull; `Streamlit` &bull; `Vercel Serverless` |
-| **BI &amp; Data Analysis** | `Microsoft Excel (PivotTables, Slicers, ColorScale Heatmaps, What-If Modeling, INDEX/MATCH)` &bull; `Power BI (DAX, Power Query, Star Schema)` &bull; `SQLite` &bull; `Pandas` &bull; `NumPy` &bull; `Matplotlib` &bull; `Seaborn` |
-| **Machine Learning &amp; MLOps** | `Scikit-learn (HistGradientBoosting, GaussianNB, KNN, LogReg, MLP, SVC)` &bull; `StratifiedKFold CV` &bull; `Pydantic` &bull; `Docker` &bull; `pytest` &bull; `unittest` |
-| **Generative AI &amp; LLMs** | `LangChain` &bull; `LangGraph (MemorySaver)` &bull; `ChromaDB` &bull; `all-MiniLM-L6-v2` &bull; `Gemini Embeddings` &bull; `Groq LPU` &bull; `Serper Search API` |
-| **Credentials** | `Prodigy InfoTech (Outstanding Remarks)` &bull; `TATA GenAI & Data Vis` &bull; `Deloitte Data Analytics` &bull; `Nasscom thingQbator` |
+| **ML, DL &amp; Computer Vision** | `Python` &bull; `PyTorch` &bull; `ONNX Runtime` &bull; `Grad-CAM` &bull; `Scikit-learn (HistGradientBoosting, GaussianNB, KNN, LogReg)` &bull; `TensorFlow` |
+| **GenAI &amp; Agentic RAG** | `LangGraph (HITL)` &bull; `LangChain` &bull; `ChromaDB` &bull; `BM25 + RRF` &bull; `all-MiniLM-L6-v2` &bull; `Gemini` &bull; `Groq LPU` |
+| **APIs, Data &amp; MLOps** | `FastAPI` &bull; `Docker` &bull; `Pytest` &bull; `GitHub Actions CI` &bull; `MySQL 8.0` &bull; `SQLite` &bull; `Pandas` &bull; `NumPy` &bull; `Power BI` |
+| **Credentials** | `Prodigy InfoTech (Outstanding Remarks)` &bull; `Nasscom thingQbator` &bull; `TATA GenAI Simulation` &bull; `Deloitte Data Analytics` |
 
 </div>
 
