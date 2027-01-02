@@ -55,7 +55,7 @@ Portfolio:  https://dev-7-patel-portfolio.vercel.app/
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00E5FF,25:0A84FF,50:5B86E5,75:F09819,100:FF512F&height=3&width=100%" alt="divider" />
 
-### Flagship Showcase // Live Interactive Portfolio
+### Flagship Showcase // Live Engineering Portfolio
 
 <table>
 <tr>
@@ -63,7 +63,7 @@ Portfolio:  https://dev-7-patel-portfolio.vercel.app/
 
 ### [Dev Patel — AI/ML Engineer Portfolio](https://dev-7-patel-portfolio.vercel.app/)
 
-A focused monochrome &amp; brass interactive engineering portfolio built with **HTML5, CSS3, Vanilla JS, and Vercel Serverless Functions**. Leads with live interactive sandboxes in **Systems Workbench (`ML · CV · AGENT · RAG · BI · SQL`)** covering Fraud Risk scoring, Multi-Domain Defect Vision (`ResNet18 + Grad-CAM + ONNX`), HealthGuard Claim Triage (`LangGraph HITL`), Campus RAG, Power BI (`Crop Executive BI` &amp; `Sales`), and 3NF MySQL — plus role-targeted 1-page PDF resumes (`?role=`) and a grounded **Dev-AI Concierge**.
+A focused monochrome &amp; brass interactive engineering portfolio built with **HTML5, CSS3, Vanilla JS, and Vercel Serverless Functions**. Leads with interactive browser simulations in **Systems Workbench (`ML · CV · AGENT · RAG · BI · SQL`)** covering Fraud Risk scoring, Multi-Domain Defect Vision (`ResNet18 + Grad-CAM + ONNX`), HealthGuard Claim Triage (`LangGraph HITL`), Campus RAG, Power BI (`Crop Executive BI` &amp; `Sales`), and 3NF MySQL — plus role-targeted 1-page PDF resumes (`?role=`) and a grounded **Dev-AI Concierge**.
 
 <br/>
 
